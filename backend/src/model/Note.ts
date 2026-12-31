@@ -21,3 +21,5 @@ const noteSchema = new Schema({
 });
 
 const Note: Model<INote> = mongoose.models.Note || mongoose.model<INote>("Note", noteSchema);
+
+export default Note;
